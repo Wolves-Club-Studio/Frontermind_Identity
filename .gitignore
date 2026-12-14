@@ -1,0 +1,11 @@
+# Source files
+/tests/
+sample_logo_preview_ok.svg
+/design/palette/yaml/
+/design/palette/json/
+
+# Pre-production files
+/assets/README.md
+/assets/store/myprettystore
+/design/palette/README.md
+/design/logo/README.md
