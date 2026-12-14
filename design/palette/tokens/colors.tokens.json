@@ -1,0 +1,50 @@
+{
+  "$description": "Frontermind brand and neutral colors. Values are sRGB.",
+  "color": {
+    "$type": "color",
+    "brand": {
+      "accent": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [0.360784, 0.133333, 0.560784],
+          "alpha": 1
+        },
+        "$description": "Accent color used by current logo artwork (#5C228F)."
+      },
+      "complementary": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [0.494118, 0.670588, 0.137255],
+          "alpha": 1
+        },
+        "$description": "Complementary color used by current logo artwork (#7EAB23)."
+      }
+    },
+    "neutral": {
+      "light": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [0.862745, 0.878431, 0.831373],
+          "alpha": 1
+        },
+        "$description": "Light neutral used by current logo artwork (#DCE0D4)."
+      },
+      "ink": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [0.058824, 0.05098, 0.066667],
+          "alpha": 1
+        },
+        "$description": "Dark neutral used by current logo artwork (#0F0D11)."
+      },
+      "white": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [1, 1, 1],
+          "alpha": 1
+        },
+        "$description": "White used by current logo artwork (#FFFFFF)."
+      }
+    }
+  }
+}

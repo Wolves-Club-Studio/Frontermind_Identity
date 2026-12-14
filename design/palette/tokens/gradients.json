@@ -1,0 +1,20 @@
+{
+  "$description": "Gradient recipes referencing color tokens in colors.tokens.json.",
+  "gradients": {
+    "brand": {
+      "type": "linear",
+      "angleDeg": 135,
+      "stops": [
+        {
+          "color": "color.brand.accent",
+          "positionPercent": 0
+        },
+        {
+          "color": "color.brand.complementary",
+          "positionPercent": 100
+        }
+      ],
+      "status": "starter"
+    }
+  }
+}

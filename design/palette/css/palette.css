@@ -1,0 +1,10 @@
+:root {
+  --fm-color-brand-accent: #5c228f;
+  --fm-color-brand-complementary: #7eab23;
+  --fm-color-neutral-light: #dce0d4;
+  --fm-color-neutral-ink: #0f0d11;
+  --fm-gradient-brand: linear-gradient(135deg,
+    var(--fm-color-brand-accent) 0%,
+    var(--fm-color-brand-complementary) 100%
+  );
+}
