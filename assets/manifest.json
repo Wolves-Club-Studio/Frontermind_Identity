@@ -1,0 +1,173 @@
+{
+  "schemaVersion": "1.0",
+  "description": "Approved logo source catalog and destination-specific consumables registry.",
+  "sourceFilePattern": "../design/logo/{fileFormat}/{sourceStem}-{sourceSuffix}.{format}",
+  "approvedSources": {
+    "compositions": [
+      {
+        "id": "wordmark",
+        "sourceStem": "frontermind-lettering",
+        "legacyName": "lettering",
+        "variantMetrics": {
+          "accent-background": {
+            "svgViewBox": "0 0 1480 720",
+            "png": { "width": 1480, "height": 720, "hasAlpha": false }
+          },
+          "complementary-background": {
+            "svgViewBox": "0 0 1480 720",
+            "png": { "width": 1480, "height": 720, "hasAlpha": false }
+          },
+          "ink-background": {
+            "svgViewBox": "0 0 1480 720",
+            "png": { "width": 1480, "height": 720, "hasAlpha": false }
+          },
+          "light-neutral-background": {
+            "svgViewBox": "0 0 1480 720",
+            "png": { "width": 1481, "height": 721, "hasAlpha": false }
+          },
+          "black-background-white-foreground": {
+            "svgViewBox": "0 0 1480 720",
+            "png": { "width": 1481, "height": 721, "hasAlpha": false }
+          },
+          "white-background-black-foreground": {
+            "svgViewBox": "0 0 1480 720",
+            "png": { "width": 1481, "height": 721, "hasAlpha": false }
+          },
+          "transparent-ink": {
+            "svgViewBox": "0 0 1480 720",
+            "png": { "width": 1480, "height": 720, "hasAlpha": true }
+          },
+          "transparent-light": {
+            "svgViewBox": "0 0 762 379",
+            "png": { "width": 1480, "height": 720, "hasAlpha": true }
+          }
+        }
+      },
+      {
+        "id": "horizontal-lockup",
+        "sourceStem": "frontermind-logo-horizontal",
+        "variantMetrics": {
+          "accent-background": {
+            "svgViewBox": "0 0 1480 720",
+            "png": { "width": 1480, "height": 720, "hasAlpha": false }
+          },
+          "complementary-background": {
+            "svgViewBox": "0 0 1480 720",
+            "png": { "width": 1480, "height": 720, "hasAlpha": false }
+          },
+          "ink-background": {
+            "svgViewBox": "0 0 1480 720",
+            "png": { "width": 1480, "height": 720, "hasAlpha": false }
+          },
+          "light-neutral-background": {
+            "svgViewBox": "0 0 1480 720",
+            "png": { "width": 1481, "height": 721, "hasAlpha": false }
+          },
+          "black-background-white-foreground": {
+            "svgViewBox": "0 0 1480 720",
+            "png": { "width": 1480, "height": 720, "hasAlpha": false }
+          },
+          "white-background-black-foreground": {
+            "svgViewBox": "0 0 1480 720",
+            "png": { "width": 1481, "height": 721, "hasAlpha": false }
+          },
+          "transparent-black": {
+            "svgViewBox": "0 0 1480 720",
+            "png": { "width": 1481, "height": 721, "hasAlpha": true }
+          },
+          "transparent-light": {
+            "svgViewBox": "0 0 1480 720",
+            "png": { "width": 1481, "height": 721, "hasAlpha": true }
+          }
+        }
+      },
+      {
+        "id": "brand-mark",
+        "sourceStem": "frontermind-logo-lettermark",
+        "legacyName": "lettermark",
+        "variantMetrics": {
+          "accent-background": {
+            "svgViewBox": "0 0 1024 1024",
+            "png": { "width": 1024, "height": 1024, "hasAlpha": false }
+          },
+          "complementary-background": {
+            "svgViewBox": "0 0 1024 1024",
+            "png": { "width": 1024, "height": 1025, "hasAlpha": false }
+          },
+          "ink-background": {
+            "svgViewBox": "0 0 1024 1024",
+            "png": { "width": 1024, "height": 1024, "hasAlpha": false }
+          },
+          "light-neutral-background": {
+            "svgViewBox": "0 0 246 246",
+            "png": { "width": 1025, "height": 1025, "hasAlpha": false }
+          },
+          "black-background-white-foreground": {
+            "svgViewBox": "0 0 1024 1024",
+            "png": { "width": 1025, "height": 1025, "hasAlpha": false }
+          },
+          "white-background-black-foreground": {
+            "svgViewBox": "0 0 1024 1024",
+            "png": { "width": 1025, "height": 1025, "hasAlpha": false }
+          },
+          "transparent-ink": {
+            "svgViewBox": "0 0 1024 1024",
+            "png": { "width": 1024, "height": 1024, "hasAlpha": true }
+          },
+          "transparent-light": {
+            "svgViewBox": "0 0 1024 1024",
+            "png": { "width": 1025, "height": 1025, "hasAlpha": true }
+          }
+        }
+      }
+    ],
+    "variants": {
+      "accent-background": {
+        "sourceSuffix": "color-accent",
+        "background": { "mode": "solid", "hex": "#5C228F", "token": "color.brand.accent" },
+        "foreground": { "hex": "#DCE0D4", "token": "color.neutral.light" }
+      },
+      "complementary-background": {
+        "sourceSuffix": "color-complementary",
+        "background": { "mode": "solid", "hex": "#7EAB23", "token": "color.brand.complementary" },
+        "foreground": { "hex": "#0F0D11", "token": "color.neutral.ink" }
+      },
+      "ink-background": {
+        "sourceSuffix": "dark",
+        "background": { "mode": "solid", "hex": "#0F0D11", "token": "color.neutral.ink" },
+        "foreground": { "hex": "#DCE0D4", "token": "color.neutral.light" }
+      },
+      "light-neutral-background": {
+        "sourceSuffix": "light",
+        "background": { "mode": "solid", "hex": "#DCE0D4", "token": "color.neutral.light" },
+        "foreground": { "hex": "#0F0D11", "token": "color.neutral.ink" }
+      },
+      "black-background-white-foreground": {
+        "sourceSuffix": "negative",
+        "background": { "mode": "solid", "hex": "#000000" },
+        "foreground": { "hex": "#FFFFFF", "token": "color.neutral.white" }
+      },
+      "white-background-black-foreground": {
+        "sourceSuffix": "positive",
+        "background": { "mode": "solid", "hex": "#FFFFFF", "token": "color.neutral.white" },
+        "foreground": { "hex": "#000000" }
+      },
+      "transparent-ink": {
+        "sourceSuffix": "transparent-dark",
+        "background": { "mode": "transparent" },
+        "foreground": { "hex": "#0F0D11", "token": "color.neutral.ink" }
+      },
+      "transparent-black": {
+        "sourceSuffix": "transparent-dark",
+        "background": { "mode": "transparent" },
+        "foreground": { "hex": "#000000" }
+      },
+      "transparent-light": {
+        "sourceSuffix": "transparent-light",
+        "background": { "mode": "transparent" },
+        "foreground": { "hex": "#DCE0D4", "token": "color.neutral.light" }
+      }
+    }
+  },
+  "consumables": []
+}
